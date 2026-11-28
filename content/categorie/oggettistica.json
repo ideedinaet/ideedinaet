@@ -1,0 +1,61 @@
+{
+  "nascosto": false,
+  "titolo": "Oggettistica",
+  "ordine": 10,
+  "lavori": [
+    {
+      "nascosto": false,
+      "data": "2026-11-28",
+      "nascondi_video": false,
+      "titolo": "Calendario Avvento",
+      "foto": "/immagini/oggettistica/shared-image-6-.jpg",
+      "altre_foto": [
+        "/immagini/oggettistica/shared-image-8-.jpg",
+        "/immagini/oggettistica/shared-image-13-.jpg",
+        "/immagini/oggettistica/shared-image-12-.jpg",
+        "/immagini/oggettistica/shared-image-11-.jpg",
+        "/immagini/oggettistica/shared-image-15-.jpg"
+      ],
+      "codice": "OGG-03",
+      "id": "oggettistica/shared-image-6"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/20231029_191441.jpg",
+      "altre_foto": [
+        "/immagini/oggettistica/20231029_191430.jpg",
+        "/immagini/oggettistica/20231029_191528.jpg"
+      ],
+      "data": "2026-11-28",
+      "descrizione": "Un incantevole villaggio innevato prende vita nel legno, tra casette fumanti, abeti e Babbo Natale che vola sopra i tetti. Realizzato con taglio laser di precisione, rifinito con tocchi di neve e completato da una slitta intagliata, porta in casa tutto il calore e la magia delle feste.",
+      "titolo": "Villaggio di Natale",
+      "codice": "OGG-04",
+      "id": "oggettistica/20231029_191441"
+    },
+    {
+      "nascosto": false,
+      "data": "2026-11-28",
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/20231222_200423.jpg",
+      "titolo": "Composizione Natalizia Luminosa con Natività su Tronco",
+      "descrizione": "Una dolce scena della Natività adagiata su un manto di neve soffice, incorniciata da un elegante arco dorato illuminato da calde micro-luci LED. Questa composizione natalizia, assemblata interamente a mano su una base in legno naturale con corteccia è un centrotavola suggestivo per portare la magia del Natale in casa o fare un regalo speciale.",
+      "codice": "OGG-02",
+      "id": "oggettistica/20231222_200423"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/image_a3c700ac.jpg",
+      "altre_foto": [
+        "/immagini/oggettistica/20231111_171002.jpg",
+        "/immagini/oggettistica/20231111_170920.jpg"
+      ],
+      "data": "2026-11-28",
+      "descrizione": "La magia della Natività racchiusa in una sfera luminosa, abbracciata dalla sagoma elegante di un albero di Natale bianco. Realizzato interamente a mano con taglio laser di precisione e rifinito con tinte all'acqua atossiche, questa decorazione di Natale è un pezzo unico per portare calore e tradizione in ogni angolo della casa.",
+      "titolo": "Albero Natale con Sfera Presepe",
+      "codice": "LAV-01",
+      "id": "oggettistica/20231112_213823"
+    }
+  ]
+}

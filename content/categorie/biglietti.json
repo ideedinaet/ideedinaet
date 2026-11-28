@@ -1,14 +1,103 @@
 {
   "nascosto": false,
+  "titolo": "Biglietti",
   "ordine": 10,
+  "copertina": "/immagini/biglietti/bgl9-02.jpg",
+  "en": {
+    "titolo": "Cards"
+  },
   "lavori": [
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/biglietti/bgl23-01.jpg",
+      "altre_foto": [
+        "/immagini/biglietti/bgl23-02.jpg",
+        "/immagini/biglietti/bgl23-03.jpg",
+        "/immagini/biglietti/bgl23-04.jpg"
+      ],
+      "data": "2026-11-25",
+      "descrizione": "Non un semplice biglietto, ma un vero percorso a sorpresa per annunciare un regalo speciale! Grazie al gioco di finestre che si aprono a cascata, questo modello hand made svela passo dopo passo la meta del prossimo viaggio o il dono più atteso. Personalizzabile nella destinazione, nei colori e nelle dediche per celebrare ogni traguardo con originalità.",
+      "titolo": "Biglietto Sorpresa – Magic Window",
+      "codice": "BIG-16",
+      "id": "biglietti/bgl23-01"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/biglietti/20260624_194122.jpg",
+      "altre_foto": [
+        "/immagini/biglietti/20260624_194025.jpg",
+        "/immagini/biglietti/20260624_194033.jpg",
+        "/immagini/biglietti/20260624_194046.jpg",
+        "/immagini/biglietti/20260624_193958.jpg"
+      ],
+      "data": "2026-11-28",
+      "descrizione": "Dall'esterno sembra un biglietto dallo stile retrò, ma all'interno nasconde un'intera officina pop-up in 3D! Tra martelli, cacciaviti, trapani e dettagli in rilievo, questa card realizzata a mano è l'augurio perfetto per chi ama creare con le proprie mani. Personalizzabile nel tema, nei dettagli e nel messaggio.",
+      "titolo": "Biglietto Pop-Up \"Officina Creativa\" - personalizzabile",
+      "codice": "BIG-17",
+      "id": "biglietti/20260624_194122"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/biglietti/20250926_192312.jpg",
+      "altre_foto": [
+        "/immagini/biglietti/20250926_192303.jpg",
+        "/immagini/biglietti/20250926_192322.jpg",
+        "/immagini/biglietti/20250927_125357.jpg",
+        "/immagini/biglietti/20250926_192241.jpg"
+      ],
+      "data": "2026-11-01",
+      "descrizione": "Un'eleganza delicata che ricorda il movimento leggero di una tenda scostata. Questo biglietto realizzato a mano gioca con pieghe geometriche, carte floreali e piccoli dettagli preziosi — come le perline, il nastro e la scritta dorata — per dare profondità e carattere ai tuoi auguri. Proprio come ogni creazione hand made, è interamente personalizzabile: puoi scegliere il tema, i colori e il messaggio per renderlo un pensiero unico, cucito su misura per chi lo riceverà.",
+      "titolo": "Biglietto Auguri Curtain",
+      "codice": "BIG-18",
+      "id": "biglietti/20250926_192312"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/biglietti/20240907_172621.jpg",
+      "altre_foto": [
+        "/immagini/biglietti/20240907_172639.jpg",
+        "/immagini/biglietti/20240907_172643.jpg",
+        "/immagini/biglietti/20240907_172704.jpg",
+        "/immagini/biglietti/20240907_172734.jpg",
+        "/immagini/biglietti/20240907_172739.jpg"
+      ],
+      "data": "2026-11-01",
+      "descrizione": "Un'esplosione di farfalle per un augurio di buon compleanno unico. Ma la vera magia di questo biglietto pop-up è che puoi personalizzarlo **in ogni dettaglio**: palloncini, cuori, teneri pet o **qualsiasi altro tema tu desideri**, realizzato su misura per te",
+      "titolo": "Biglietto Auguri Pop-up",
+      "codice": "BIG-19",
+      "id": "biglietti/20240907_172621"
+    },
+    {
+      "nascosto": false,
+      "data": "2026-11-25",
+      "nascondi_video": false,
+      "foto": "/immagini/biglietti/20240907_172305.jpg",
+      "altre_foto": [
+        "/immagini/biglietti/20240907_172319.jpg",
+        "/immagini/biglietti/20240907_172356.jpg",
+        "/immagini/biglietti/20240907_172441.jpg",
+        "/immagini/biglietti/bgl17-04.jpg",
+        "/immagini/biglietti/20240908_113313.jpg",
+        "/immagini/biglietti/bgl17-02.jpg",
+        "/immagini/biglietti/bgl17-03.jpg"
+      ],
+      "titolo": "Biglietto Auguri Z-Fold",
+      "codice": "BIG-20",
+      "id": "biglietti/20240907_172305"
+    },
     {
       "nascosto": false,
       "nascondi_video": false,
       "foto": "/immagini/biglietti/bgl14-01.jpg",
       "altre_foto": [
         "/immagini/biglietti/bgl14-03.jpg",
-        "/immagini/biglietti/bgl14-04.jpg"
+        "/immagini/biglietti/bgl14-04.jpg",
+        "/immagini/biglietti/bgl14-05.jpg",
+        "/immagini/biglietti/bgl14-06.jpg"
       ],
       "data": "2026-11-01",
       "descrizione": "**L'emozione di una sorpresa che prende forma tra le mani.** Dietro la delicata copertina floreale impreziosita da un fiore traforato in rilievo, questo biglietto artigianale nasconde un ingegnoso gioco di pieghe tridimensionali. Aprendolo, i pannelli interni ruotano e si dispiegano per rivelare un messaggio speciale, una destinazione o una notizia importante, accompagnati da uno spazio dedicato ai tuoi auguri personali. Creato su misura su richiesta, trasforma ogni ricorrenza in un momento indimenticabile.",
@@ -233,10 +322,5 @@
       "codice": "BIG-06",
       "id": "biglietti/bgl18-01"
     }
-  ],
-  "titolo": "Biglietti",
-  "copertina": "/immagini/biglietti/bgl9-02.jpg",
-  "en": {
-    "titolo": "Cards"
-  }
+  ]
 }
