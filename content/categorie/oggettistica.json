@@ -2,7 +2,114 @@
   "nascosto": false,
   "titolo": "Oggettistica",
   "ordine": 10,
+  "copertina": "/immagini/oggettistica/img-20240420-wa0004.jpg",
   "lavori": [
+    {
+      "nascosto": false,
+      "data": "2026-11-01",
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/20230924_191708.jpg",
+      "titolo": "Portafoto personalizzato Bebè",
+      "codice": "OGG-05",
+      "id": "oggettistica/20230924_191708"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/20240328_211311.jpg",
+      "altre_foto": [
+        "/immagini/oggettistica/20240328_211303.jpg",
+        "/immagini/oggettistica/20240329_113608.jpg",
+        "/immagini/oggettistica/20240329_113612.jpg",
+        "/immagini/oggettistica/20240329_113620.jpg"
+      ],
+      "data": "2026-11-01",
+      "descrizione": "Praticità e stile hand made si incontrano in questo portarotolo da parete in legno con comoda mensola portaspezie. Tagliato e inciso al laser, conquista con le sue linee morbide, i bordi a contrasto e i dettagli a tema culinario sullo schienale e sui fianchi. Rifinito a mano con vernici all'acqua atossiche, è perfetto per tenere tutto in ordine con un tocco accogliente. Il tema e i colori sono personalizzabili",
+      "titolo": "Mensola Portaspezie e Portarotolo \"Cuisine\" in Legno",
+      "codice": "OGG-06",
+      "id": "oggettistica/20240328_211311"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/img-20240420-wa0004.jpg",
+      "altre_foto": [
+        "/immagini/oggettistica/img-20240420-wa0005.jpg"
+      ],
+      "data": "2026-11-01",
+      "descrizione": "Appendiabiti da parete di design raffigurante lo skyline di Milano, intagliato al laser su legno e rifinito a mano con vernice all'acqua atossica nero opaco. Completo di quattro pomelli tondi integrati nella base, trasforma l'ingresso, lo studio o l'ufficio in uno spazio moderno e ricercato.",
+      "titolo": "Appendiabiti da Parete \"Skyline Milano\"",
+      "codice": "OGG-07",
+      "id": "oggettistica/img-20240420-wa0004"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/20240312_202254.jpg",
+      "altre_foto": [
+        "/immagini/oggettistica/20240312_202242.jpg",
+        "/immagini/oggettistica/20240317_190823.jpg",
+        "/immagini/oggettistica/20240316_211351.jpg"
+      ],
+      "data": "2026-11-01",
+      "descrizione": "Un set d'arredo divertente, pensato per dare calore all'ingresso o ai piccoli spazi di casa. L'appendiabiti e il portachiavi coordinati, tagliati al laser e dipinti con vernici all'acqua atossiche, giocano con le sagome di tre gufi portafortuna dal cuore intagliato, unendo design hand made e funzionalità.",
+      "titolo": "Gufetti Portafortuna (Appendiabiti + Portachiavi da parete)",
+      "codice": "OGG-08",
+      "id": "oggettistica/20240312_202254"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/20240312_213915.jpg",
+      "altre_foto": [
+        "/immagini/oggettistica/20240317_190340.jpg",
+        "/immagini/oggettistica/20240317_190425.jpg",
+        "/immagini/oggettistica/20240317_190647.jpg"
+      ],
+      "data": "2026-11-01",
+      "descrizione": "Un set d'arredo dal gusto romantico e divertente, pensato per dare calore all'ingresso o ai piccoli spazi di casa. L'appendiabiti e il portachiavi coordinati, tagliati al laser e dipinti con vernici all'acqua atossiche, giocano con le sagome di un piccolo villaggio, unendo design hand made e funzionalità.",
+      "titolo": "Sweet Village (Appendiabiti+Portachiavi da parete)",
+      "codice": "OGG-09",
+      "id": "oggettistica/20240312_213915"
+    },
+    {
+      "nascosto": false,
+      "data": "2026-11-01",
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/20250505_231737.jpg",
+      "titolo": "Orologio da Parete \"Clessidra\"",
+      "descrizione": "Un'interpretazione poetica e ironica del tempo che passa. Questo originale orologio da parete a forma di clessidra è realizzato a mano in pregiato legno di Niangon, con le sue calde venature bruno-rossastre a incorniciare un quadrante bianco minimalista. Mentre le lancette continuano a segnare le ore nella parte superiore, i numeri sembrano cadere e raccogliersi sul fondo, proprio come i granelli di sabbia. Un complemento d'arredo unico e di carattere, perfetto per dare personalità al soggiorno, allo studio o come idea regalo.",
+      "codice": "OGG-10",
+      "id": "oggettistica/20250505_231737"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/image_de8848a.jpg",
+      "altre_foto": [
+        "/immagini/oggettistica/image_4dfa6422.jpg"
+      ],
+      "data": "2026-11-28",
+      "descrizione": "Un piccolo mondo incantato racchiuso nella sagoma di una stella cometa che si illumina di magia. Realizzata in legno naturale con taglio laser multistrato, questa decorazione crea un suggestivo effetto tridimensionale tra boschi innevati, cervi, casette e la slitta di Babbo Natale, reso ancora più caldo dalle luci interne. Il dettaglio che la rende davvero unica? È interamente personalizzabile con il nome che desideri.",
+      "titolo": "Stella Cometa Luminosa 3D Personalizzata",
+      "codice": "OGG-11",
+      "id": "oggettistica/image_de8848a"
+    },
+    {
+      "nascosto": false,
+      "nascondi_video": false,
+      "foto": "/immagini/oggettistica/20240317_185955.jpg",
+      "altre_foto": [
+        "/immagini/oggettistica/20240310_183540.jpg",
+        "/immagini/oggettistica/20240310_183727.jpg",
+        "/immagini/oggettistica/20240310_183739.jpg"
+      ],
+      "data": "2026-11-01",
+      "descrizione": "Delicato triciclo portadolci in legno tagliato al laser e rifinito a mano con vernici all'acqua atossiche. Il cestino con bordo intagliato e le farfalle celesti in rilievo lo rendono l'idea perfetta per presentare ovetti pasquali e dolcetti, o come portapiante primaverile.",
+      "titolo": "Triciclo portadolci o portapiante ",
+      "codice": "OGG-12",
+      "id": "oggettistica/20240317_185955"
+    },
     {
       "nascosto": false,
       "data": "2026-11-28",
@@ -11,7 +118,7 @@
       "foto": "/immagini/oggettistica/shared-image-6-.jpg",
       "altre_foto": [
         "/immagini/oggettistica/shared-image-8-.jpg",
-        "/immagini/oggettistica/shared-image-13-.jpg",
+        "/immagini/oggettistica/shared-image-10-.jpg",
         "/immagini/oggettistica/shared-image-12-.jpg",
         "/immagini/oggettistica/shared-image-11-.jpg",
         "/immagini/oggettistica/shared-image-15-.jpg"
