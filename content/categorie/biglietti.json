@@ -20,7 +20,11 @@
       "descrizione": "Non un semplice biglietto, ma un vero percorso a sorpresa per annunciare un regalo speciale! Grazie al gioco di finestre che si aprono a cascata, questo modello hand made svela passo dopo passo la meta del prossimo viaggio o il dono più atteso. Personalizzabile nella destinazione, nei colori e nelle dediche per celebrare ogni traguardo con originalità.",
       "titolo": "Biglietto Sorpresa – Magic Window",
       "codice": "BIG-16",
-      "id": "biglietti/bgl23-01"
+      "id": "biglietti/bgl23-01",
+      "en": {
+        "titolo": "Surprise card – Magic Window",
+        "descrizione": "Not just a card, but a real surprise trail to announce a special gift! Thanks to a series of windows that open one after another, this handmade design reveals, step by step, the destination of the next trip or the most longed-for present. The destination, colours and messages can all be personalised, to celebrate every milestone in an original way."
+      }
     },
     {
       "nascosto": false,
@@ -36,7 +40,11 @@
       "descrizione": "Dall'esterno sembra un biglietto dallo stile retrò, ma all'interno nasconde un'intera officina pop-up in 3D! Tra martelli, cacciaviti, trapani e dettagli in rilievo, questa card realizzata a mano è l'augurio perfetto per chi ama creare con le proprie mani. Personalizzabile nel tema, nei dettagli e nel messaggio.",
       "titolo": "Biglietto Pop-Up \"Officina Creativa\" - personalizzabile",
       "codice": "BIG-17",
-      "id": "biglietti/20260624_194122"
+      "id": "biglietti/20260624_194122",
+      "en": {
+        "titolo": "Pop-up card \"Creative Workshop\" - customisable",
+        "descrizione": "From the outside it looks like a retro-style card, but inside it hides an entire 3D pop-up workshop! With hammers, screwdrivers, drills and raised details, this handmade card is the perfect greeting for anyone who loves making things with their own hands. The theme, details and message can all be personalised."
+      }
     },
     {
       "nascosto": false,
@@ -52,7 +60,11 @@
       "descrizione": "Un'eleganza delicata che ricorda il movimento leggero di una tenda scostata. Questo biglietto realizzato a mano gioca con pieghe geometriche, carte floreali e piccoli dettagli preziosi — come le perline, il nastro e la scritta dorata — per dare profondità e carattere ai tuoi auguri. Proprio come ogni creazione hand made, è interamente personalizzabile: puoi scegliere il tema, i colori e il messaggio per renderlo un pensiero unico, cucito su misura per chi lo riceverà.",
       "titolo": "Biglietto Auguri Curtain",
       "codice": "BIG-18",
-      "id": "biglietti/20250926_192312"
+      "id": "biglietti/20250926_192312",
+      "en": {
+        "titolo": "Curtain greeting card",
+        "descrizione": "A delicate elegance that recalls the gentle movement of a curtain drawn aside. This handmade card plays with geometric folds, floral papers and small precious details — such as beads, ribbon and gold lettering — to give depth and character to your wishes. Like every handmade creation, it is fully customisable: you can choose the theme, colours and message to make it a one-of-a-kind gift, tailor-made for whoever receives it."
+      }
     },
     {
       "nascosto": false,
@@ -69,7 +81,11 @@
       "descrizione": "Un'esplosione di farfalle per un augurio di buon compleanno unico. Ma la vera magia di questo biglietto pop-up è che puoi personalizzarlo **in ogni dettaglio**: palloncini, cuori, teneri pet o **qualsiasi altro tema tu desideri**, realizzato su misura per te",
       "titolo": "Biglietto Auguri Pop-up",
       "codice": "BIG-19",
-      "id": "biglietti/20240907_172621"
+      "id": "biglietti/20240907_172621",
+      "en": {
+        "titolo": "Pop-up greeting card",
+        "descrizione": "A burst of butterflies for a truly unique happy birthday. But the real magic of this pop-up card is that you can customise it **in every detail**: balloons, hearts, cute pets or **any other theme you like**, made just for you"
+      }
     },
     {
       "nascosto": false,
@@ -87,7 +103,10 @@
       ],
       "titolo": "Biglietto Auguri Z-Fold",
       "codice": "BIG-20",
-      "id": "biglietti/20240907_172305"
+      "id": "biglietti/20240907_172305",
+      "en": {
+        "titolo": "Z-fold greeting card"
+      }
     },
     {
       "nascosto": false,
@@ -103,7 +122,11 @@
       "descrizione": "**L'emozione di una sorpresa che prende forma tra le mani.** Dietro la delicata copertina floreale impreziosita da un fiore traforato in rilievo, questo biglietto artigianale nasconde un ingegnoso gioco di pieghe tridimensionali. Aprendolo, i pannelli interni ruotano e si dispiegano per rivelare un messaggio speciale, una destinazione o una notizia importante, accompagnati da uno spazio dedicato ai tuoi auguri personali. Creato su misura su richiesta, trasforma ogni ricorrenza in un momento indimenticabile.",
       "titolo": "Biglietto Auguri Pop-Up",
       "codice": "BIG-07",
-      "id": "biglietti/bgl14-01"
+      "id": "biglietti/bgl14-01",
+      "en": {
+        "titolo": "Pop-up greeting card",
+        "descrizione": "**The thrill of a surprise taking shape in your hands.** Behind the delicate floral cover, embellished with a raised cut-out flower, this handcrafted card hides a clever play of three-dimensional folds. As you open it, the inner panels turn and unfold to reveal a special message, a destination or important news, together with a space for your personal wishes. Made to order, it turns every occasion into an unforgettable moment."
+      }
     },
     {
       "nascosto": false,
@@ -117,7 +140,11 @@
       "descrizione": "**Un dolce augurio con sorpresa**\nTenero e curato in ogni dettaglio, questo biglietto con tasca nasconde un cartoncino estraibile perfetto per scrivere la tua dedica speciale. Realizzato artigianalmente con carte selezionate, spago bicolore e busta kraft coordinata, è completamente personalizzabile nei colori, nei temi e nei messaggi. Un'idea originale non solo per un compleanno o una nascita, ma anche come invito unico per una festa.",
       "titolo": "Biglietto Auguri Bimba/o",
       "codice": "BIG-08",
-      "id": "biglietti/bgl13-02"
+      "id": "biglietti/bgl13-02",
+      "en": {
+        "titolo": "Baby girl/boy greeting card",
+        "descrizione": "**A sweet greeting with a surprise**\nTender and carefully finished in every detail, this card with a pocket hides a pull-out card that's perfect for writing your special message. Handcrafted with selected papers, two-tone twine and a matching kraft envelope, it can be fully customised in colours, themes and messages. An original idea not only for a birthday or a birth, but also as a unique party invitation."
+      }
     },
     {
       "nascosto": false,
@@ -136,7 +163,11 @@
       "descrizione": "**Un regalo dentro il regalo**\nQuesto biglietto tridimensionale trasforma un augurio in una vera e propria scenografia di carta. Ideato per svelare la sorpresa di un viaggio in Toscana, ricostruisce un suggestivo paesaggio ricco di dettagli in rilievo e include una piccola pergamena per un messaggio personale. Custodito in una scatola realizzata su misura, è il modo più originale ed emozionante per rendere unico un momento speciale.\n\nE' completamente personalizzabile nei temi, nei colori e nelle destinazioni per rendere unico ogni tuo momento speciale: dal compleanno alla laurea, a un anniversario",
       "titolo": "Biglietto Regalo 3D",
       "codice": "BIG-09",
-      "id": "biglietti/bgl12-01"
+      "id": "biglietti/bgl12-01",
+      "en": {
+        "titolo": "3D gift card",
+        "descrizione": "**A gift within the gift**\nThis three-dimensional card turns a greeting into a true paper stage set. Designed to reveal the surprise of a trip to Tuscany, it recreates an evocative landscape full of raised details and includes a small scroll for a personal message. Kept in a made-to-measure box, it's the most original and exciting way to make a special moment unique.\n\nIt can be fully customised in themes, colours and destinations to make every special moment of yours unique: from a birthday to a graduation or an anniversary"
+      }
     },
     {
       "nascosto": false,
@@ -145,7 +176,10 @@
       "foto": "/immagini/biglietti/bgl10-01.jpg",
       "titolo": "Biglietto Compleanno",
       "codice": "BIG-10",
-      "id": "biglietti/bgl10-01"
+      "id": "biglietti/bgl10-01",
+      "en": {
+        "titolo": "Birthday card"
+      }
     },
     {
       "nascosto": false,
@@ -164,7 +198,10 @@
       ],
       "titolo": "Biglietto Compleanno Z-Fold",
       "codice": "BIG-11",
-      "id": "biglietti/bgl9-00"
+      "id": "biglietti/bgl9-00",
+      "en": {
+        "titolo": "Z-fold birthday card"
+      }
     },
     {
       "nascosto": false,
@@ -180,7 +217,10 @@
         "/immagini/biglietti/bgl3-06.jpg"
       ],
       "codice": "BIG-12",
-      "id": "biglietti/bgl3-01"
+      "id": "biglietti/bgl3-01",
+      "en": {
+        "titolo": "Birthday cards"
+      }
     },
     {
       "nascosto": false,
@@ -197,7 +237,10 @@
         "/immagini/biglietti/bgl2-06.jpg"
       ],
       "codice": "BIG-13",
-      "id": "biglietti/bgl2-00"
+      "id": "biglietti/bgl2-00",
+      "en": {
+        "titolo": "Birthday cards"
+      }
     },
     {
       "nascosto": false,
@@ -209,7 +252,10 @@
         "/immagini/biglietti/bgl1-02.jpg"
       ],
       "codice": "BIG-14",
-      "id": "biglietti/bgl1-01"
+      "id": "biglietti/bgl1-01",
+      "en": {
+        "titolo": "Birthday card"
+      }
     },
     {
       "nascosto": false,
@@ -224,7 +270,10 @@
         "/immagini/biglietti/bgl21-04.jpg"
       ],
       "codice": "BIG-15",
-      "id": "biglietti/bgl21-00"
+      "id": "biglietti/bgl21-00",
+      "en": {
+        "titolo": "Set of Christmas greeting cards"
+      }
     },
     {
       "nascosto": false,

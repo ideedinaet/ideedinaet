@@ -11,7 +11,10 @@
       "foto": "/immagini/oggettistica/20230924_191708.jpg",
       "titolo": "Portafoto personalizzato Bebè",
       "codice": "OGG-05",
-      "id": "oggettistica/20230924_191708"
+      "id": "oggettistica/20230924_191708",
+      "en": {
+        "titolo": "Personalised baby photo frame"
+      }
     },
     {
       "nascosto": false,
@@ -27,7 +30,11 @@
       "descrizione": "Praticità e stile hand made si incontrano in questo portarotolo da parete in legno con comoda mensola portaspezie. Tagliato e inciso al laser, conquista con le sue linee morbide, i bordi a contrasto e i dettagli a tema culinario sullo schienale e sui fianchi. Rifinito a mano con vernici all'acqua atossiche, è perfetto per tenere tutto in ordine con un tocco accogliente. Il tema e i colori sono personalizzabili",
       "titolo": "Mensola Portaspezie e Portarotolo \"Cuisine\" in Legno",
       "codice": "OGG-06",
-      "id": "oggettistica/20240328_211311"
+      "id": "oggettistica/20240328_211311",
+      "en": {
+        "titolo": "Wooden spice shelf and kitchen roll holder \"Cuisine\"",
+        "descrizione": "Practicality and handmade style come together in this wall-mounted wooden kitchen roll holder with a handy spice shelf. Laser cut and engraved, it wins you over with its soft lines, contrasting edges and cooking-themed details on the back and sides. Hand-finished with non-toxic water-based paints, it's perfect for keeping everything tidy with a welcoming touch. The theme and colours can be customised"
+      }
     },
     {
       "nascosto": false,
@@ -40,7 +47,11 @@
       "descrizione": "Appendiabiti da parete di design raffigurante lo skyline di Milano, intagliato al laser su legno e rifinito a mano con vernice all'acqua atossica nero opaco. Completo di quattro pomelli tondi integrati nella base, trasforma l'ingresso, lo studio o l'ufficio in uno spazio moderno e ricercato.",
       "titolo": "Appendiabiti da Parete \"Skyline Milano\"",
       "codice": "OGG-07",
-      "id": "oggettistica/img-20240420-wa0004"
+      "id": "oggettistica/img-20240420-wa0004",
+      "en": {
+        "titolo": "Wall coat rack \"Milan Skyline\"",
+        "descrizione": "A designer wall coat rack depicting the Milan skyline, laser cut in wood and hand-finished with non-toxic matt black water-based paint. Complete with four round knobs built into the base, it turns an entrance, study or office into a modern, refined space."
+      }
     },
     {
       "nascosto": false,
@@ -55,7 +66,11 @@
       "descrizione": "Un set d'arredo divertente, pensato per dare calore all'ingresso o ai piccoli spazi di casa. L'appendiabiti e il portachiavi coordinati, tagliati al laser e dipinti con vernici all'acqua atossiche, giocano con le sagome di tre gufi portafortuna dal cuore intagliato, unendo design hand made e funzionalità.",
       "titolo": "Gufetti Portafortuna (Appendiabiti + Portachiavi da parete)",
       "codice": "OGG-08",
-      "id": "oggettistica/20240312_202254"
+      "id": "oggettistica/20240312_202254",
+      "en": {
+        "titolo": "Lucky owls (wall coat rack + key holder)",
+        "descrizione": "A fun set of furnishings, designed to bring warmth to the entrance or to small spaces in the home. The matching coat rack and key holder, laser cut and painted with non-toxic water-based paints, play with the silhouettes of three lucky owls with cut-out hearts, combining handmade design and practicality."
+      }
     },
     {
       "nascosto": false,
@@ -70,7 +85,11 @@
       "descrizione": "Un set d'arredo dal gusto romantico e divertente, pensato per dare calore all'ingresso o ai piccoli spazi di casa. L'appendiabiti e il portachiavi coordinati, tagliati al laser e dipinti con vernici all'acqua atossiche, giocano con le sagome di un piccolo villaggio, unendo design hand made e funzionalità.",
       "titolo": "Sweet Village (Appendiabiti+Portachiavi da parete)",
       "codice": "OGG-09",
-      "id": "oggettistica/20240312_213915"
+      "id": "oggettistica/20240312_213915",
+      "en": {
+        "titolo": "Sweet Village (wall coat rack + key holder)",
+        "descrizione": "A set of furnishings with a romantic, playful feel, designed to bring warmth to the entrance or to small spaces in the home. The matching coat rack and key holder, laser cut and painted with non-toxic water-based paints, play with the silhouettes of a little village, combining handmade design and practicality."
+      }
     },
     {
       "nascosto": false,
@@ -80,7 +99,11 @@
       "titolo": "Orologio da Parete \"Clessidra\"",
       "descrizione": "Un'interpretazione poetica e ironica del tempo che passa. Questo originale orologio da parete a forma di clessidra è realizzato a mano in pregiato legno di Niangon, con le sue calde venature bruno-rossastre a incorniciare un quadrante bianco minimalista. Mentre le lancette continuano a segnare le ore nella parte superiore, i numeri sembrano cadere e raccogliersi sul fondo, proprio come i granelli di sabbia. Un complemento d'arredo unico e di carattere, perfetto per dare personalità al soggiorno, allo studio o come idea regalo.",
       "codice": "OGG-10",
-      "id": "oggettistica/20250505_231737"
+      "id": "oggettistica/20250505_231737",
+      "en": {
+        "titolo": "Wall clock \"Hourglass\"",
+        "descrizione": "A poetic, ironic take on the passing of time. This original hourglass-shaped wall clock is handmade in fine Niangon wood, whose warm reddish-brown grain frames a minimalist white dial. While the hands keep marking the hours at the top, the numbers seem to fall and gather at the bottom, just like grains of sand. A unique piece of décor full of character, perfect for adding personality to a living room or study, or as a gift idea."
+      }
     },
     {
       "nascosto": false,
@@ -93,7 +116,11 @@
       "descrizione": "Un piccolo mondo incantato racchiuso nella sagoma di una stella cometa che si illumina di magia. Realizzata in legno naturale con taglio laser multistrato, questa decorazione crea un suggestivo effetto tridimensionale tra boschi innevati, cervi, casette e la slitta di Babbo Natale, reso ancora più caldo dalle luci interne. Il dettaglio che la rende davvero unica? È interamente personalizzabile con il nome che desideri.",
       "titolo": "Stella Cometa Luminosa 3D Personalizzata",
       "codice": "OGG-11",
-      "id": "oggettistica/image_de8848a"
+      "id": "oggettistica/image_de8848a",
+      "en": {
+        "titolo": "Personalised 3D light-up shooting star",
+        "descrizione": "A small enchanted world enclosed in the shape of a shooting star that lights up with magic. Made from natural wood with multi-layer laser cutting, this decoration creates a striking three-dimensional effect with snowy woods, deer, little houses and Santa's sleigh, made even cosier by the lights inside. The detail that makes it truly unique? It can be personalised with any name you like."
+      }
     },
     {
       "nascosto": false,
@@ -108,7 +135,11 @@
       "descrizione": "Delicato triciclo portadolci in legno tagliato al laser e rifinito a mano con vernici all'acqua atossiche. Il cestino con bordo intagliato e le farfalle celesti in rilievo lo rendono l'idea perfetta per presentare ovetti pasquali e dolcetti, o come portapiante primaverile.",
       "titolo": "Triciclo portadolci o portapiante ",
       "codice": "OGG-12",
-      "id": "oggettistica/20240317_185955"
+      "id": "oggettistica/20240317_185955",
+      "en": {
+        "titolo": "Tricycle sweet or plant holder",
+        "descrizione": "A delicate tricycle sweet holder in laser-cut wood, hand-finished with non-toxic water-based paints. The basket with its cut-out rim and the raised light-blue butterflies make it the perfect idea for presenting Easter eggs and sweets, or as a spring plant holder."
+      }
     },
     {
       "nascosto": false,
@@ -124,7 +155,10 @@
         "/immagini/oggettistica/shared-image-15-.jpg"
       ],
       "codice": "OGG-03",
-      "id": "oggettistica/shared-image-6"
+      "id": "oggettistica/shared-image-6",
+      "en": {
+        "titolo": "Advent calendar"
+      }
     },
     {
       "nascosto": false,
@@ -138,7 +172,11 @@
       "descrizione": "Un incantevole villaggio innevato prende vita nel legno, tra casette fumanti, abeti e Babbo Natale che vola sopra i tetti. Realizzato con taglio laser di precisione, rifinito con tocchi di neve e completato da una slitta intagliata, porta in casa tutto il calore e la magia delle feste.",
       "titolo": "Villaggio di Natale",
       "codice": "OGG-04",
-      "id": "oggettistica/20231029_191441"
+      "id": "oggettistica/20231029_191441",
+      "en": {
+        "titolo": "Christmas village",
+        "descrizione": "An enchanting snowy village comes to life in wood, with smoking chimneys, fir trees and Santa flying over the rooftops. Made with precision laser cutting, finished with touches of snow and completed by a carved sleigh, it brings all the warmth and magic of the holidays into your home."
+      }
     },
     {
       "nascosto": false,
@@ -148,7 +186,11 @@
       "titolo": "Composizione Natalizia Luminosa con Natività su Tronco",
       "descrizione": "Una dolce scena della Natività adagiata su un manto di neve soffice, incorniciata da un elegante arco dorato illuminato da calde micro-luci LED. Questa composizione natalizia, assemblata interamente a mano su una base in legno naturale con corteccia è un centrotavola suggestivo per portare la magia del Natale in casa o fare un regalo speciale.",
       "codice": "OGG-02",
-      "id": "oggettistica/20231222_200423"
+      "id": "oggettistica/20231222_200423",
+      "en": {
+        "titolo": "Light-up Christmas nativity centrepiece on a log",
+        "descrizione": "A gentle Nativity scene resting on a soft blanket of snow, framed by an elegant golden arch lit by warm LED micro-lights. Assembled entirely by hand on a natural wood base with its bark, this Christmas arrangement is a striking centrepiece to bring the magic of Christmas into your home or to make a special gift."
+      }
     },
     {
       "nascosto": false,
@@ -162,7 +204,14 @@
       "descrizione": "La magia della Natività racchiusa in una sfera luminosa, abbracciata dalla sagoma elegante di un albero di Natale bianco. Realizzato interamente a mano con taglio laser di precisione e rifinito con tinte all'acqua atossiche, questa decorazione di Natale è un pezzo unico per portare calore e tradizione in ogni angolo della casa.",
       "titolo": "Albero Natale con Sfera Presepe",
       "codice": "LAV-01",
-      "id": "oggettistica/20231112_213823"
+      "id": "oggettistica/20231112_213823",
+      "en": {
+        "titolo": "Christmas tree with nativity sphere",
+        "descrizione": "The magic of the Nativity enclosed in a glowing sphere, embraced by the elegant silhouette of a white Christmas tree. Made entirely by hand with precision laser cutting and finished with non-toxic water-based paints, this Christmas decoration is a one-of-a-kind piece that brings warmth and tradition to every corner of the home."
+      }
     }
-  ]
+  ],
+  "en": {
+    "titolo": "Home & décor"
+  }
 }

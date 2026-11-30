@@ -11,7 +11,10 @@
       "titolo": "Portacandela",
       "foto": "/immagini/profumatori/20260417_183453_2.jpg",
       "codice": "PRO-03",
-      "id": "profumatori/20260417_183453_2"
+      "id": "profumatori/20260417_183453_2",
+      "en": {
+        "titolo": "Candle holder"
+      }
     },
     {
       "foto": "/immagini/profumatori/20251026_171216.jpg",

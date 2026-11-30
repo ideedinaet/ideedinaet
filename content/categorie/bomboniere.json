@@ -15,7 +15,10 @@
         "/immagini/bomboniere/img-20200827-wa0003.jpg"
       ],
       "codice": "BOM-03",
-      "id": "bomboniere/img-20200827-wa0001"
+      "id": "bomboniere/img-20200827-wa0001",
+      "en": {
+        "titolo": "Easter treats"
+      }
     },
     {
       "nascosto": false,
@@ -27,7 +30,10 @@
         "/immagini/bomboniere/img_20191027_133017.jpg"
       ],
       "codice": "BOM-04",
-      "id": "bomboniere/img_20191027_132919"
+      "id": "bomboniere/img_20191027_132919",
+      "en": {
+        "titolo": "Birth"
+      }
     },
     {
       "nascosto": false,
@@ -36,7 +42,10 @@
       "titolo": "Strenne di Natale",
       "foto": "/immagini/bomboniere/img_20181213_001252.jpg",
       "codice": "BOM-05",
-      "id": "bomboniere/img_20181213_001252"
+      "id": "bomboniere/img_20181213_001252",
+      "en": {
+        "titolo": "Christmas gifts"
+      }
     },
     {
       "nascosto": false,
@@ -50,7 +59,10 @@
         ""
       ],
       "codice": "BOM-06",
-      "id": "bomboniere/image_ebcbf5df"
+      "id": "bomboniere/image_ebcbf5df",
+      "en": {
+        "titolo": "Christmas gifts"
+      }
     },
     {
       "nascosto": false,
@@ -65,7 +77,10 @@
         "/immagini/bomboniere/20250505_201443.jpg"
       ],
       "codice": "BOM-07",
-      "id": "bomboniere/20250505_200353"
+      "id": "bomboniere/20250505_200353",
+      "en": {
+        "titolo": "Birthday"
+      }
     },
     {
       "nascosto": false,
@@ -77,7 +92,10 @@
         "/immagini/bomboniere/image_524b7806.jpg"
       ],
       "codice": "BOM-08",
-      "id": "bomboniere/image_bf1b2b5b"
+      "id": "bomboniere/image_bf1b2b5b",
+      "en": {
+        "titolo": "Graduation"
+      }
     },
     {
       "nascosto": false,
@@ -90,7 +108,10 @@
         "/immagini/bomboniere/img_20191201_115408.jpg"
       ],
       "codice": "BOM-09",
-      "id": "bomboniere/img_20191201_115325"
+      "id": "bomboniere/img_20191201_115325",
+      "en": {
+        "titolo": "Graduation"
+      }
     },
     {
       "titolo": "Acquisto casa",
